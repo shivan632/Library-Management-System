@@ -1,0 +1,16 @@
+B001|Effective Java|Joshua Bloch|Addison-Wesley|true
+B002|Clean Code|Robert C. Martin|Prentice Hall|false
+B003|Head First Java|Kathy Sierra & Bert Bates|O'Reilly Media|true
+B004|Java: The Complete Reference|Herbert Schildt|McGraw Hill|true
+B005|Introduction to Algorithms|Thomas H. Cormen|MIT Press|false
+B006|Design Patterns|Erich Gamma et al.|Addison-Wesley|true
+B007|Operating System Concepts|Abraham Silberschatz|Wiley|true
+B008|Database System Concepts|Henry F. Korth|McGraw Hill|true
+B009|Computer Networking|James F. Kurose|Pearson|true
+B010|Head First Design Patterns|Eric Freeman|O'Reilly Media|true
+B011|Data Structures and Algorithms in Java|Robert Lafore|Sams Publishing|true
+B012|Core Java Volume I|Cay S. Horstmann|Pearson|true
+B013|Software Engineering|Ian Sommerville|Pearson|true
+B014|Discrete Mathematics and Its Applications|Kenneth H. Rosen|McGraw Hill|true
+B015|Thinking in Java|Bruce Eckel|Prentice Hall|true
+B016|Java Concurrency in Practice|Brian Goetz|Addison-Wesley|true

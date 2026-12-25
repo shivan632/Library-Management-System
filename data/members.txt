@@ -1,0 +1,5 @@
+M001|Aarav Sharma|9876543210
+M002|Priya Verma|priya.verma@jiit.ac.in
+M003|Rohan Mehta|9811223344
+M004|Ananya Gupta|ananya.gupta@jiit.ac.in
+M005|Kabir Singh|9899001122
